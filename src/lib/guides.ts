@@ -1628,7 +1628,7 @@ export const guides: Guide[] = [
           "Selling and buying on the same day means both at once: the old house is emptied in the morning and the loaded van waits for the new keys. Book the van for the whole day rather than a morning slot, and ask before the day [what waiting time costs](/moving-guides/removal-company-waiting-charges/).",
         ],
         outro: [
-          "Manchester parking adds a date of its own. A council bay suspension is booked for a specific day, so have the completion date confirmed at exchange before you apply. [Reserving parking for a move](/moving-guides/how-to-reserve-parking-for-a-move-in-manchester/) explains how the booking works.",
+          "Manchester parking adds a date of its own. A council bay suspension is booked for a specific day, so have the completion date confirmed at exchange before you apply. [Reserving parking for a move](/moving-guides/how-to-reserve-parking-for-a-move-in-manchester/) explains how the booking works, and around the bank holidays [moving house at Christmas](/moving-guides/moving-house-at-christmas-in-manchester/) sets out which days can still be completion days.",
         ],
       },
       {
@@ -2165,6 +2165,99 @@ export const guides: Guide[] = [
       {
         q: "Is there still a cap on care costs in England?",
         a: "No. The planned lifetime cap was cancelled with the rest of the charging reforms in July 2024, so the £23,250 means test still applies.",
+      },
+    ],
+  },
+  {
+    slug: "moving-house-at-christmas-in-manchester",
+    title: "Moving House at Christmas | Frank's Van and Man Manchester",
+    h1: "Moving House at Christmas in Manchester",
+    metaDescription:
+      "Moving house at Christmas in Manchester: the 2026 bank holidays and completion dates, the Christmas Markets in the city centre, changed bin days, recycling moving boxes and the tree, and driving a van in winter.",
+    updated: "2026-11-27",
+    answer:
+      "Over Christmas 2026 the bank holidays are Friday 25 December, Monday 28 December and Friday 1 January, and completion money does not move on those days or at weekends. In Manchester the city centre is at its busiest until 22 December while the Christmas Markets run, and the council moves the bin collections due on Christmas Day and New Year's Day to the weekend.",
+    sections: [
+      {
+        h2: "Bank Holidays and Completion Dates",
+        body: [
+          "In England the Christmas bank holidays for 2026 fall on Friday 25 December, Monday 28 December, which is the substitute day for Boxing Day because 26 December is a Saturday, and Friday 1 January 2027.",
+          "Completion money usually moves by CHAPS, which the Bank of England says is open from 6am to 6pm, Monday to Friday, except on bank holidays. A purchase that relies on it cannot complete from Christmas Day to Monday 28 December, which leaves Thursday 24 December and Tuesday 29 to Thursday 31 December as the working days around the break. A completion on one of those days has little room if the money is late, as our guide to [keys arriving late](/moving-guides/keys-delayed-moving-day/) explains.",
+        ],
+        outro: [
+          "Agree the completion date at exchange and book the van for it as soon as it is fixed. [Completion day](/moving-guides/completion-day-moving-house/) covers how the day itself runs, from the money arriving to the keys being released.",
+        ],
+      },
+      {
+        h2: "The Christmas Markets and the City Centre",
+        body: [
+          "Manchester's Christmas Markets run from Friday 6 November to Tuesday 22 December 2026 at ten sites across the city centre: Albert Square, Lincoln Square, King Street, St Ann's Square, the Corn Exchange, Exchange Street, New Cathedral Street, Market Street, Exchange Square and Cathedral Gardens. Albert Square and Cathedral Gardens stay open until Sunday 3 January 2027, and Lincoln Square has a market for the first time this year.",
+          "The council calls the festive period a busy time for the city and recommends the Bee Network's trams and buses for getting around. For a move into or out of a city centre flat while the markets are on, we plan the loading for early in the day and check where the van can stand, and [reserving parking for a move](/moving-guides/how-to-reserve-parking-for-a-move-in-manchester/) explains how to book a bay if the street needs one.",
+        ],
+      },
+      {
+        h2: "Bin Days and Moving Boxes",
+        body: [
+          "Manchester City Council moves two collections this Christmas. Bins due on Friday 25 December 2026 are emptied on Sunday 27 December instead, and bins due on Friday 1 January 2027 on Saturday 2 January. Every other collection day stays the same.",
+          "Flattened moving boxes go in the blue paper and card bin, crushed down so more of them fit. Take out any plastic packaging, bubble wrap and polystyrene first, because those go in the grey general waste bin. What will not fit can go to the tip, or we can take it away as a [rubbish removal](/services/rubbish-removal/) on the day of the move.",
+        ],
+      },
+      {
+        h2: "Trees, Lights and Electricals",
+        body: [
+          "A real Christmas tree can be recycled in January once the lights, decorations, stand and any wooden base are off. From 30 December to 30 January the council takes trees at drop-off points including Heaton Park, Wythenshawe Park, Castlefield Bowl and Sackville Gardens, and Just Helping collects them between 14 and 19 January 2027 if you book by 10 January. Artificial trees cannot be recycled.",
+          "Christmas lights, cables and other electrical items go to a tip, not a bin, and batteries should not go in any of your bins. The same applies to an old lamp or kettle that is not making the move, while furniture in good condition can be [donated](/moving-guides/donating-furniture-in-manchester/) instead of thrown away.",
+        ],
+      },
+      {
+        h2: "Driving the Van in Winter",
+        body: [
+          "The Highway Code warns that in icy or snowy weather stopping distances can be ten times greater than on dry roads, even where the roads have been treated. A loaded van needs that room, so on a frosty morning we allow more time between the two addresses, not less.",
+          "Clear the path to the front door before we arrive if you can, so nobody carries a wardrobe across ice. Wet weather brings its own work, which [moving house in the rain](/moving-guides/moving-house-in-the-rain/) covers.",
+        ],
+      },
+    ],
+    related: [
+      { label: "Completion day", href: "/moving-guides/completion-day-moving-house/" },
+      { label: "Keys arriving late on moving day", href: "/moving-guides/keys-delayed-moving-day/" },
+      { label: "Reserving parking for a move in Manchester", href: "/moving-guides/how-to-reserve-parking-for-a-move-in-manchester/" },
+      { label: "Rubbish removal", href: "/services/rubbish-removal/" },
+      { label: "Get a quote", href: "/quote/" },
+    ],
+    sources: [
+      {
+        label: "Bank of England: CHAPS",
+        href: "https://www.bankofengland.co.uk/payments/chaps",
+      },
+      {
+        label: "Manchester City Council: Christmas bin days and recycling",
+        href: "https://www.manchester.gov.uk/bins-rubbish-and-recycling/recycling-christmas-trees-wrapping-and-more",
+      },
+    ],
+    faqs: [
+      {
+        q: "Can you complete on a house over Christmas?",
+        a: "Not on a bank holiday or at a weekend, because CHAPS, which usually carries the completion money, is closed. Around Christmas 2026 the working days are Thursday 24 December and Tuesday 29 to Thursday 31 December.",
+      },
+      {
+        q: "What are the bank holidays over Christmas 2026?",
+        a: "Friday 25 December, Monday 28 December, which is the substitute day for Boxing Day, and Friday 1 January 2027.",
+      },
+      {
+        q: "When are the Manchester Christmas Markets in 2026?",
+        a: "From Friday 6 November to Tuesday 22 December 2026, with Albert Square and Cathedral Gardens open until Sunday 3 January 2027.",
+      },
+      {
+        q: "Do Manchester bin collections change at Christmas?",
+        a: "Two do. Bins due on Friday 25 December are emptied on Sunday 27 December, and bins due on Friday 1 January on Saturday 2 January. All other days stay the same.",
+      },
+      {
+        q: "Can moving boxes go in the recycling in Manchester?",
+        a: "Yes. Flatten them and put them in the blue paper and card bin, after taking out any plastic packaging, bubble wrap and polystyrene, which go in the grey bin.",
+      },
+      {
+        q: "Where can I recycle a Christmas tree in Manchester?",
+        a: "From 30 December to 30 January at council drop-off points including Heaton Park, Wythenshawe Park and Castlefield Bowl, or through a Just Helping collection between 14 and 19 January 2027.",
       },
     ],
   },

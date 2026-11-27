@@ -88,6 +88,7 @@ page to scroll sideways on a phone.
 | 33 | 2026-11-24 | P2 | Manchester to Leicester Removals | `/routes/manchester-to-leicester/` |
 | 34 | 2026-11-25 | P2 | Moving a Parent Into a Care Home in Manchester (guide) | `/moving-guides/moving-a-parent-into-a-care-home-in-manchester/` |
 | 35 | 2026-11-26 | P2 | Manchester to Cambridge Removals | `/routes/manchester-to-cambridge/` |
+| 36 | 2026-11-27 | P2 | Moving House at Christmas in Manchester (guide) | `/moving-guides/moving-house-at-christmas-in-manchester/` |
 
 Day 1 also built the segment itself: `src/lib/studentRemovals.ts`, the
 `/student-removals/` hub, the `[slug]` route, sitemap entries, and header and
@@ -169,6 +170,14 @@ left out because its finish could not be confirmed, and so are the M6 Thelwall V
 which sit north of where a south Manchester van joins the M6. The council's current pages do
 not mention rising bollards, so the historic centre section describes the camera control only.
 
+Day 36 (2026-11-27): no earlier page targets Christmas moves; Christmas was only mentioned
+in passing on route and student pages. Bank holidays come from the GOV.UK bank holidays
+feed, CHAPS hours from the Bank of England, market dates and sites from the official
+Christmas Markets pages, and bin changes, tree drop-offs and Just Helping dates from the
+council's Christmas recycling page (read in Chrome; it is 403 to curl). The winter driving
+line is Highway Code rule 230. The inbound link is in the completion-day guide's timing
+section. The page dates itself to Christmas 2026 and needs a refresh before Christmas 2027.
+
 Note for the next council page: Bury, Oldham, Rochdale and Wigan all publish no
 dispensation fee, so four pages already make that negative point. Lead any
 further borough page on what the council does publish, not on the absence.
@@ -190,6 +199,8 @@ zones. /locations/hulme/ stays the generic man and van page. End of Term (day
 the university pages and /services/student-storage-manchester/.
 
 ## Indexing
+
+2026-11-27: day 36 page (`/moving-guides/moving-house-at-christmas-in-manchester/`) is committed locally and waits for the push command; request indexing after it deploys.
 
 2026-11-26: day 34 page was requested on 2026-11-25 (accepted). Day 35 page (`/routes/manchester-to-cambridge/`) goes in after deploy; if GSC refuses, request it on the next free day.
 
