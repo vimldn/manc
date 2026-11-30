@@ -89,6 +89,7 @@ page to scroll sideways on a phone.
 | 34 | 2026-11-25 | P2 | Moving a Parent Into a Care Home in Manchester (guide) | `/moving-guides/moving-a-parent-into-a-care-home-in-manchester/` |
 | 35 | 2026-11-26 | P2 | Manchester to Cambridge Removals | `/routes/manchester-to-cambridge/` |
 | 36 | 2026-11-27 | P2 | Moving House at Christmas in Manchester (guide) | `/moving-guides/moving-house-at-christmas-in-manchester/` |
+| 37 | 2026-11-30 | P2 | Manchester to Oxford Removals | `/routes/manchester-to-oxford/` |
 
 Day 1 also built the segment itself: `src/lib/studentRemovals.ts`, the
 `/student-removals/` hub, the `[slug]` route, sitemap entries, and header and
@@ -178,6 +179,13 @@ council's Christmas recycling page (read in Chrome; it is 403 to curl). The wint
 line is Highway Code rule 230. The inbound link is in the completion-day guide's timing
 section. The page dates itself to Christmas 2026 and needs a refresh before Christmas 2027.
 
+Day 37 (2026-11-30): oxfordshire.gov.uk did not load from this machine (curl and Chrome both
+failed), so the Oxford page gives no zero emission zone charge amounts or hours and no bay
+suspension fee or notice period. The traffic filter facts come from the county council's
+blogs.oxfordshire.gov.uk guide and the zone streets from Oxford City Council's ZEZ page. The
+only M40 roadworks press release found was from 2016, so the page has no roadworks section.
+The inbound link is in the long distance service page's route list, after Cambridge.
+
 Note for the next council page: Bury, Oldham, Rochdale and Wigan all publish no
 dispensation fee, so four pages already make that negative point. Lead any
 further borough page on what the council does publish, not on the absence.
@@ -199,6 +207,8 @@ zones. /locations/hulme/ stays the generic man and van page. End of Term (day
 the university pages and /services/student-storage-manchester/.
 
 ## Indexing
+
+2026-11-30: day 37 page (`/routes/manchester-to-oxford/`) is committed locally behind day 36; both wait for the push command, then request indexing.
 
 2026-11-27: day 36 page (`/moving-guides/moving-house-at-christmas-in-manchester/`) is committed locally and waits for the push command; request indexing after it deploys.
 

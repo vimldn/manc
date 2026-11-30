@@ -1421,6 +1421,107 @@ export const routePages: RoutePage[] = [
     ],
     reviewed: "November 2026",
   },
+  {
+    slug: "manchester-to-oxford",
+    navLabel: "Manchester to Oxford",
+    name: "Manchester to Oxford",
+    h1: "Manchester to Oxford Removals",
+    title: "Man and Van Manchester to Oxford | Frank's Van and Man Manchester",
+    metaDescription:
+      "Man and van from Manchester to Oxford and back: about 158 miles via the M6 and M40, traffic filters that let vans through but fine cars, the city centre zero emission zone, and parking at both ends.",
+    cardBlurb: "Down the M6 and M40 to traffic filters that let vans straight through.",
+    intro: [
+      "Manchester to Oxford is about 158 miles. Google Maps' fastest route runs south on the M6 and the M40, and it put the drive at a little over three hours in usual traffic when we checked.",
+      "That makes a long day, but a flat or a small house is still a one day job. Oxford asks two questions of a move: whether a car on the day will cross one of the new traffic filters, and whether either address is on the handful of city centre streets inside the zero emission zone.",
+    ],
+    keyFacts: [
+      { label: "Road distance", value: "About 158 miles via the M6 and M40" },
+      { label: "Drive time", value: "A little over three hours in usual traffic" },
+      { label: "Traffic filters", value: "Cars only, vans pass free at any time" },
+      { label: "Zero emission zone", value: "Daily charge for petrol and diesel vehicles in a few city centre streets" },
+      { label: "Clean Air Zone", value: "None in Oxford or on the route" },
+      { label: "Long distance move", value: rate("long-distance") },
+    ],
+    sections: [
+      {
+        h2: "The M6 and the M40",
+        body:
+          "From Manchester the van heads south on the M6, the same motorway as our [Birmingham](/routes/manchester-to-birmingham/) run, and crosses to the M40 south of Birmingham. Google Maps offers a second route over the M42 that took about a quarter of an hour longer when we checked, so we choose between them on the day by the traffic.",
+        outro:
+          "The motorway passes Birmingham well outside its Clean Air Zone, which charges only inside the A4540 Middleway, so the van pays nothing on the way down. In Oxfordshire it leaves the M40 for the A34 or the A40, depending on which side of the city the address is.",
+      },
+      {
+        h2: "Oxford's Traffic Filters",
+        body:
+          "On 28 September 2026 traffic filters replaced Oxford's temporary congestion charge, at the same places and at the same times. Hythe Bridge Street, St Cross Road, St Clement's Street and Thames Street are filtered from 7am to 7pm every day, and Marston Ferry Road and Hollow Way from 7am to 9am and 3pm to 6pm, Monday to Saturday.",
+        outro:
+          "[The county council's guide](https://blogs.oxfordshire.gov.uk/traffic-filters/) says the filters apply to cars only, and that vans, mopeds and motorbikes can pass through them at any time, so the removal van goes straight through. Your own car is a different matter. In the first six months a first crossing without a permit brings a warning letter, and a second crossing, or any crossing after that, brings a £70 fine, reduced to £35 if paid within 21 days. Plan the car's route to the new address around the filters.",
+      },
+      {
+        h2: "The Zero Emission Zone",
+        body:
+          "Oxford started Britain's first zero emission zone on 28 February 2022. The pilot covers a small group of city centre streets, among them Cornmarket Street, Queen Street, New Inn Hall Street, Ship Street, St Michael's Street, Bonn Square, Shoe Lane and parts of New Road and Market Street.",
+        outro:
+          "Inside it, [every petrol and diesel vehicle](https://www.oxford.gov.uk/air-quality-projects/oxford-zero-emission-zone-zez-pilot), hybrids included, pays a daily charge unless it qualifies for a discount or an exemption, and fully electric vehicles go in free. If either address, or the spot where the van needs to stop, is on one of those streets, tell us when you ask for a quote so the charge is in the price.",
+      },
+      {
+        h2: "Parking at Both Ends",
+        body:
+          "At the Manchester end, a city centre flat or a street of permit bays may need a council bay suspension, and [reserving parking for a move](/moving-guides/how-to-reserve-parking-for-a-move-in-manchester/) explains how to book one and how far ahead.",
+        outro:
+          "In Oxford, on-street parking and the residents' parking schemes are run by Oxfordshire County Council. Tell us the Oxford street when you book, and we will check before the day whether the van can load there or needs a bay suspended.",
+      },
+      {
+        h2: "What a Manchester to Oxford Move Costs",
+        body:
+          "Oxford is priced as a [long distance move](/services/long-distance-removals/): one fixed figure for the route, the load and the mileage, agreed before the day. At about 158 miles each way it is a long day, so we start early.",
+        outro:
+          "The van pays no road charge on the way, and none in Oxford unless an address is inside the zero emission zone. Oxford has no Clean Air Zone of the kind Birmingham and Bristol run. The starting bands for each service are [on the rate card](/prices/).",
+      },
+    ],
+    booking: [
+      "Send us both addresses, with floors and whether there is a lift.",
+      "Tell us roughly what is moving, or send a few photos.",
+      "Tell us if either Oxford address is inside the zero emission zone, so the daily charge is in the quote.",
+      "If you are driving your own car to Oxford, plan its route around the traffic filters.",
+      "We confirm the date, the van and the fixed price in writing before the day.",
+    ],
+    faqs: [
+      {
+        q: "How far is Manchester to Oxford?",
+        a: "About 158 miles by road via the M6 and the M40. Google Maps put the drive at a little over three hours in usual traffic when we checked.",
+      },
+      {
+        q: "Can a removal van go through Oxford's traffic filters?",
+        a: "Yes. The filters apply to cars only, and vans, mopeds and motorbikes can pass through them at any time.",
+      },
+      {
+        q: "Where are Oxford's traffic filters?",
+        a: "On Hythe Bridge Street, St Cross Road, St Clement's Street and Thames Street, from 7am to 7pm every day, and on Marston Ferry Road and Hollow Way at peak times, Monday to Saturday.",
+      },
+      {
+        q: "What is the fine for driving a car through an Oxford traffic filter?",
+        a: "£70, reduced to £35 if paid within 21 days. In the first six months after the filters started on 28 September 2026, a first crossing brings a warning letter instead.",
+      },
+      {
+        q: "Does a removal van pay Oxford's zero emission zone charge?",
+        a: "Only if it enters the pilot zone, a small group of city centre streets including Cornmarket Street and Queen Street, and is not fully electric. Petrol and diesel vehicles, hybrids included, pay a daily charge there.",
+      },
+      {
+        q: "Does Oxford have a Clean Air Zone?",
+        a: "Not a charging Clean Air Zone like Birmingham's or Bristol's. It has the smaller zero emission zone in the city centre, and the M6 passes Birmingham outside that city's zone.",
+      },
+    ],
+    related: [
+      { label: "Long distance man and van from Manchester", path: "/services/long-distance-removals/" },
+      { label: "Manchester to Birmingham removals", path: "/routes/manchester-to-birmingham/" },
+      { label: "Manchester to Cambridge removals", path: "/routes/manchester-to-cambridge/" },
+      { label: "Manchester to Bristol removals", path: "/routes/manchester-to-bristol/" },
+      { label: "House removals", path: "/services/house-removals/" },
+      { label: "Prices", path: "/prices/" },
+    ],
+    reviewed: "November 2026",
+  },
 ];
 
 export const getRoutePage = (slug: string) => routePages.find((p) => p.slug === slug);
