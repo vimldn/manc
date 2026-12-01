@@ -90,6 +90,7 @@ page to scroll sideways on a phone.
 | 35 | 2026-11-26 | P2 | Manchester to Cambridge Removals | `/routes/manchester-to-cambridge/` |
 | 36 | 2026-11-27 | P2 | Moving House at Christmas in Manchester (guide) | `/moving-guides/moving-house-at-christmas-in-manchester/` |
 | 37 | 2026-11-30 | P2 | Manchester to Oxford Removals | `/routes/manchester-to-oxford/` |
+| 38 | 2026-12-01 | P2 | Manchester to Norwich Removals | `/routes/manchester-to-norwich/` |
 
 Day 1 also built the segment itself: `src/lib/studentRemovals.ts`, the
 `/student-removals/` hub, the `[slug]` route, sitemap entries, and header and
@@ -186,6 +187,16 @@ blogs.oxfordshire.gov.uk guide and the zone streets from Oxford City Council's Z
 only M40 roadworks press release found was from 2016, so the page has no roadworks section.
 The inbound link is in the long distance service page's route list, after Cambridge.
 
+Day 38 (2026-12-01): no earlier page mentioned Norwich. Google Maps gave three routes at about
+4 hr 35 (195 miles via the A628 and A17, 241 via the M6 Toll and A14, 211 via the M62 and A17),
+so the page gives the first two and links the Sheffield and Cambridge pages for the shared roads.
+norfolk.gov.uk shows a Cloudflare check in Chrome and is 403 to curl, so the page gives no Norwich
+bay suspension process. UEA's key dates load by script and could not be read, so the page has no
+student section. The Thickthorn and North Tuddenham facts come from National Highways' scheme
+pages (updates of 27 November and 14 October 2026). The A11 overnight closures (7 to 13 December)
+date the page, so refresh the Thickthorn section after December. Inbound link: the long distance
+service page's route list, after Oxford.
+
 Note for the next council page: Bury, Oldham, Rochdale and Wigan all publish no
 dispensation fee, so four pages already make that negative point. Lead any
 further borough page on what the council does publish, not on the absence.
@@ -207,6 +218,8 @@ zones. /locations/hulme/ stays the generic man and van page. End of Term (day
 the university pages and /services/student-storage-manchester/.
 
 ## Indexing
+
+2026-12-01: day 36 and 37 pages were requested on 2026-11-30 after deploy (accepted). Day 38 page (`/routes/manchester-to-norwich/`) goes in after deploy; if GSC refuses, request it on the next free day.
 
 2026-11-30: day 37 page (`/routes/manchester-to-oxford/`) is committed locally behind day 36; both wait for the push command, then request indexing.
 

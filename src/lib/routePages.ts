@@ -1522,6 +1522,113 @@ export const routePages: RoutePage[] = [
     ],
     reviewed: "November 2026",
   },
+  {
+    slug: "manchester-to-norwich",
+    navLabel: "Manchester to Norwich",
+    name: "Manchester to Norwich",
+    h1: "Manchester to Norwich Removals",
+    title: "Man and Van Manchester to Norwich | Frank's Van and Man Manchester",
+    metaDescription:
+      "Man and van from Manchester to Norwich and back: about 195 miles over the Woodhead Pass and the A17, or 241 by the M6 Toll, the A11 and A47 works at Thickthorn, and planning the day around drivers' hours.",
+    cardBlurb: "Across the Pennines and Lincolnshire to the works at Thickthorn.",
+    intro: [
+      "Manchester to Norwich is about 195 miles by the shortest road, over the Woodhead Pass and across Lincolnshire on the A17. Google Maps also offers 241 miles by the M6, the M6 Toll and the A14, and when we checked it put both at about four and a half hours in usual traffic.",
+      "That makes Norwich one of the longest runs we do in a day. A move there is planned around three things: an early start, the weather on the Pennines, and the junction works where both routes meet on the edge of the city.",
+    ],
+    keyFacts: [
+      { label: "Road distance", value: "About 195 miles via the A17, or 241 via the M6 Toll" },
+      { label: "Drive time", value: "About four and a half hours in usual traffic" },
+      { label: "Thickthorn junction", value: "A11 and A47 works until 2028/29" },
+      { label: "A11 at Thickthorn", value: "Closed overnight 7 to 13 December 2026" },
+      { label: "Clean Air Zone", value: "None in Norwich or on either route" },
+      { label: "Long distance move", value: rate("long-distance") },
+    ],
+    sections: [
+      {
+        h2: "Over the Pennines or Down the M6",
+        body:
+          "The shortest way leaves Manchester on the M67 and crosses the Pennines on the A628 over the Woodhead Pass, the same crossing as our [Sheffield](/routes/manchester-to-sheffield/) run, which covers when the moorland roads close. It then takes the M1, the M18 and the A1 south to Newark, crosses Lincolnshire on the A17 to King's Lynn and follows the A47 to Norwich.",
+        outro:
+          "The other way is the M6 south and the M6 Toll round Birmingham, the same road as our [Cambridge](/routes/manchester-to-cambridge/) run as far as the A14, and then the A11 into Norfolk. It is 46 miles longer, and Google Maps put it at the same time. We choose between them on the morning by the traffic and the weather, and if snow shuts the Woodhead Pass the van goes over the M62 instead.",
+      },
+      {
+        h2: "Thickthorn Junction",
+        body:
+          "Both routes meet at Thickthorn, south west of Norwich, where the A11 joins the A47 southern bypass. [National Highways](https://nationalhighways.co.uk/roads-and-travel/road-projects/east/a47-thickthorn-junction-near-norwich/) is adding two new connections there to ease congestion, in a scheme costed at £216 million to £239 million that is due to finish in 2028/29. Through the works the A11 has two lanes southbound and one northbound, the direction a van from the M6 is travelling, and National Highways has said there is not room for a second northbound lane at this stage.",
+        outro:
+          "The A11 also closes in both directions overnight between Thickthorn and Wymondham, from 8pm to 6am, from Monday 7 to Friday 11 December and on Saturday 12 and Sunday 13 December 2026, with a signed diversion along the B1172 Norwich Road. A daytime move misses those closures, but a van heading home late that week should expect the diversion. The A47 westbound exit slip road at Thickthorn is down to one lane until winter 2027.",
+      },
+      {
+        h2: "The A47 From King's Lynn",
+        body:
+          "On the A17 route the last stretch is the A47 east of Dereham, where National Highways is upgrading the road between North Tuddenham and Easton to dual carriageway. The scheme completes the dual carriageway between Norwich and Dereham and is due to finish in 2026/27, and the old Easton roundabout was removed during a weekend closure this summer.",
+        outro:
+          "Expect roadworks speed limits and the odd overnight closure on that stretch until it opens. At Easton, the junction of Dereham Road and Church Lane is closed to through traffic until early January 2027 while a new junction and local access road are built, which matters only if an address is in Easton itself.",
+      },
+      {
+        h2: "A Full Day at the Wheel",
+        body:
+          "Under the [GB domestic drivers' hours rules](https://www.gov.uk/drivers-hours/gb-domestic-rules), a goods vehicle driver must not drive for more than 10 hours in a day or be on duty for more than 11, and loading and unloading count as duty time. A return trip to Norwich is about nine hours of driving before a single box is carried.",
+        outro:
+          "So a Norwich move starts early, and we plan the timing with you when we quote. A small load can fit inside one working day, while a full house may need the van loaded the evening before or the return run left for the next morning. Either way the price is fixed before the day.",
+      },
+      {
+        h2: "Parking at Both Ends",
+        body:
+          "At the Manchester end, a city centre flat or a street of permit bays may need a council bay suspension, and [reserving parking for a move](/moving-guides/how-to-reserve-parking-for-a-move-in-manchester/) explains how to book one and how far ahead.",
+        outro:
+          "In Norwich, Norfolk County Council is the highway authority. Tell us the Norwich street when you book, and we will check before the day whether the van can load outside or needs a bay suspended.",
+      },
+      {
+        h2: "What a Manchester to Norwich Move Costs",
+        body:
+          "Norwich is priced as a [long distance move](/services/long-distance-removals/): one fixed figure for the route, the load and the mileage, agreed before the day. The price does not change with the road we take on the morning.",
+        outro:
+          "Neither route passes through a Clean Air Zone. Norwich is not on GOV.UK's list of charging zones, and the M6 passes Birmingham outside that city's zone. The starting bands for each service are [on the rate card](/prices/).",
+      },
+    ],
+    booking: [
+      "Send us both addresses, with floors and whether there is a lift.",
+      "Tell us roughly what is moving, or send a few photos, so we can plan the day around the drivers' hours limits.",
+      "Tell us if either address is on a street with permit bays or yellow lines.",
+      "We confirm the date, the van and the fixed price in writing before the day.",
+    ],
+    faqs: [
+      {
+        q: "How far is Manchester to Norwich?",
+        a: "About 195 miles by the shortest route, over the Woodhead Pass and along the A17, or 241 miles by the M6 Toll and the A14. Google Maps put both at about four and a half hours in usual traffic when we checked.",
+      },
+      {
+        q: "Can a man and van do Manchester to Norwich in a day?",
+        a: "A small load can. The return trip is about nine hours of driving, and a goods vehicle driver is limited to 10 hours at the wheel and 11 on duty in a working day, so a full house may need the van loaded the evening before or the return run left for the next morning.",
+      },
+      {
+        q: "Are there roadworks at Thickthorn junction near Norwich?",
+        a: "Yes. National Highways is rebuilding the junction of the A11 and A47, with the work due to finish in 2028/29. The A11 has one lane northbound through the works, and the A47 westbound exit slip road is down to one lane until winter 2027.",
+      },
+      {
+        q: "Is the A11 closed at night near Norwich in December 2026?",
+        a: "Yes, between Thickthorn and Wymondham in both directions, from 8pm to 6am, from 7 to 11 December and on 12 and 13 December, with a signed diversion along the B1172 Norwich Road.",
+      },
+      {
+        q: "Which way does the van go if the Woodhead Pass is closed?",
+        a: "Over the M62 instead, or down the M6. Google Maps' route via the M62 and the A17 is about 211 miles. The price is fixed before the day, so it does not change.",
+      },
+      {
+        q: "Does Norwich have a Clean Air Zone?",
+        a: "No. Norwich is not on GOV.UK's list of charging Clean Air Zones, and neither route to it passes through one.",
+      },
+    ],
+    related: [
+      { label: "Long distance man and van from Manchester", path: "/services/long-distance-removals/" },
+      { label: "Manchester to Sheffield removals", path: "/routes/manchester-to-sheffield/" },
+      { label: "Manchester to Cambridge removals", path: "/routes/manchester-to-cambridge/" },
+      { label: "Manchester to Nottingham removals", path: "/routes/manchester-to-nottingham/" },
+      { label: "House removals", path: "/services/house-removals/" },
+      { label: "Prices", path: "/prices/" },
+    ],
+    reviewed: "December 2026",
+  },
 ];
 
 export const getRoutePage = (slug: string) => routePages.find((p) => p.slug === slug);
