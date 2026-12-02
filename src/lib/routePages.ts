@@ -1629,6 +1629,106 @@ export const routePages: RoutePage[] = [
     ],
     reviewed: "December 2026",
   },
+  {
+    slug: "manchester-to-coventry",
+    navLabel: "Manchester to Coventry",
+    name: "Manchester to Coventry",
+    h1: "Manchester to Coventry Removals",
+    title: "Man and Van Manchester to Coventry | Frank's Van and Man Manchester",
+    metaDescription:
+      "Man and van from Manchester to Coventry and back: about 105 miles via the M6 Toll, M42 and A45, the city's seven camera bus gates, bay suspensions at £25 a bay a day, dispensation waivers and the cost.",
+    cardBlurb: "Down the M6 Toll to a city of camera bus gates.",
+    intro: [
+      "Manchester to Coventry is about 105 miles. Google Maps' usual route takes the M56 and the M6 south, the M6 Toll round Birmingham and the M42 to the A45, and it put the drive at a little over two hours in usual traffic when we checked.",
+      "A flat or a house is a comfortable one day job, with time to load, drive and unload. What needs planning is the Coventry end: seven camera bus gates, and a council that wants five working days' notice to suspend a parking bay.",
+    ],
+    keyFacts: [
+      { label: "Road distance", value: "About 105 miles via the M6 Toll, M42 and A45" },
+      { label: "Drive time", value: "A little over two hours in usual traffic" },
+      { label: "Bus gates", value: "Seven, camera enforced, £70 penalty" },
+      { label: "Bay suspension", value: "£50 a request plus £25 a bay a day" },
+      { label: "Clean Air Zone", value: "None in Coventry or on the route" },
+      { label: "Long distance move", value: rate("long-distance") },
+    ],
+    sections: [
+      {
+        h2: "The M6, the M6 Toll and the A45",
+        body:
+          "From Manchester the van takes the M56 to the M6 and heads south on the same motorway as our [Birmingham](/routes/manchester-to-birmingham/) run, which covers the M6 roadworks. Past Cannock it takes the M6 Toll round Birmingham, joins the M42 and leaves at junction 6 for the A45 Coventry Road, past Birmingham Airport and into Coventry from the west.",
+        outro:
+          "Google Maps also offers a toll free route on the M6 through Birmingham itself, about 103 miles, which was slower in the traffic when we checked, so we choose on the morning. Junction 6 is near the end of a £282 million upgrade: in April 2026 [National Highways](https://nationalhighways.co.uk/roads-and-travel/road-projects/west-midlands/m42-junction-6/) lifted the roadworks between junctions 5 and 6 as its work along the motorway reached completion.",
+      },
+      {
+        h2: "Coventry's Bus Gates",
+        body:
+          "Coventry City Council enforces seven bus gates with cameras: Gosford Street, Greyfriars Road, the junction of Hales Street with the Burges, Sky Blue Way, Stoney Road, Tile Hill Lane and Whittle Arch. Greyfriars Road went live on 8 September 2025, and most of the seven are in or close to the city centre.",
+        outro:
+          "Only pedal cycles, buses, wheelchair accessible taxis and emergency vehicles answering a call may use them, so a removal van may not, and neither may your own car. The council's cameras post a £70 penalty charge to the registered keeper, reduced to £35 if paid within 21 days and raised to £105 if still unpaid after 28 days. The city's bus lanes run 24 hours a day under the same rules, so we plan the last mile to the door before the day.",
+      },
+      {
+        h2: "Suspending a Parking Bay",
+        body:
+          "The council suspends a parking bay when a vehicle has to be parked for longer than allowed or in a restricted area. Its examples are building works, emergency works and essential renovations, so ask Parking Services whether a house move qualifies on your street. A request needs at least five working days' notice, not counting weekends and bank holidays, and the form asks for the vehicle registration, the bay's location, type and length, the number of days and the reason.",
+        outro:
+          "[Bay suspensions](https://www.coventry.gov.uk/parking-enforcement/parking-bay-suspension) cost £50 a request plus £25 a bay a day, and a standard bay is 5 metres, so two bays for one day come to £100. An officer phones to take the card payment and a confirmation email follows. Because the form asks for the van's registration and a company name, tell us when you book if the street needs a suspension, so it can be requested in time.",
+      },
+      {
+        h2: "Dispensation Waivers and School Gates",
+        body:
+          "Where the van has to stand on a restriction for longer than the rules allow, the council issues a parking dispensation waiver for the same kinds of reason. It needs one working day's notice and is sent by email, and the council's published prices are £20 a day with five days' notice, £30 a day with less, or £60 for a week.",
+        outro:
+          "Waivers are never issued for disabled bays, zigzag markings including school keep clear lines, bus stops or taxi bays. The council also runs a car fitted with a number plate camera around school gates, which posts £70 parking tickets, so the van never waits on the zigzags outside a school.",
+      },
+      {
+        h2: "What a Manchester to Coventry Move Costs",
+        body:
+          "Coventry is priced as a [long distance move](/services/long-distance-removals/): one fixed figure for the route, the load and the mileage, agreed before the day. The price does not change with the road we take on the morning, toll or no toll.",
+        outro:
+          "Any bay suspension or waiver is paid to the council, not to us. At the Manchester end, [reserving parking for a move](/moving-guides/how-to-reserve-parking-for-a-move-in-manchester/) explains how to book a bay, and the starting bands for each service are [on the rate card](/prices/).",
+      },
+    ],
+    booking: [
+      "Send us both addresses, with floors and whether there is a lift.",
+      "Tell us roughly what is moving, or send a few photos.",
+      "Tell us if the Coventry address is on permit bays or a restriction, so a suspension or waiver can be requested in time.",
+      "We confirm the date, the van and the fixed price in writing before the day.",
+    ],
+    faqs: [
+      {
+        q: "How far is Manchester to Coventry?",
+        a: "About 105 miles via the M6, the M6 Toll, the M42 and the A45. Google Maps put the drive at a little over two hours in usual traffic when we checked.",
+      },
+      {
+        q: "Where are Coventry's bus gates?",
+        a: "Gosford Street, Greyfriars Road, Hales Street at the junction with the Burges, Sky Blue Way, Stoney Road, Tile Hill Lane and Whittle Arch. All seven are enforced by cameras.",
+      },
+      {
+        q: "What is the fine for driving through a Coventry bus gate?",
+        a: "£70, reduced to £35 if paid within 21 days and raised to £105 if unpaid after 28 days. Only cycles, buses, wheelchair accessible taxis and emergency vehicles on a call are exempt.",
+      },
+      {
+        q: "How much does a parking bay suspension cost in Coventry?",
+        a: "£50 a request plus £25 a bay a day, with a standard bay 5 metres long. The council needs at least five working days' notice, not counting weekends and bank holidays.",
+      },
+      {
+        q: "What is a parking dispensation waiver in Coventry?",
+        a: "Permission from the council for a vehicle to park for longer than allowed or in a restricted area. It needs one working day's notice, the published price is £20 a day with five days' notice or £30 a day with less, and it is never issued for disabled bays, zigzags, bus stops or taxi bays.",
+      },
+      {
+        q: "Does Coventry have a Clean Air Zone?",
+        a: "No. Coventry is not on GOV.UK's list of charging Clean Air Zones, and the M6 Toll and the M42 pass Birmingham well outside that city's zone.",
+      },
+    ],
+    related: [
+      { label: "Long distance man and van from Manchester", path: "/services/long-distance-removals/" },
+      { label: "Manchester to Birmingham removals", path: "/routes/manchester-to-birmingham/" },
+      { label: "Manchester to Leicester removals", path: "/routes/manchester-to-leicester/" },
+      { label: "Manchester to Oxford removals", path: "/routes/manchester-to-oxford/" },
+      { label: "House removals", path: "/services/house-removals/" },
+      { label: "Prices", path: "/prices/" },
+    ],
+    reviewed: "December 2026",
+  },
 ];
 
 export const getRoutePage = (slug: string) => routePages.find((p) => p.slug === slug);

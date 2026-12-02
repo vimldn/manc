@@ -91,6 +91,7 @@ page to scroll sideways on a phone.
 | 36 | 2026-11-27 | P2 | Moving House at Christmas in Manchester (guide) | `/moving-guides/moving-house-at-christmas-in-manchester/` |
 | 37 | 2026-11-30 | P2 | Manchester to Oxford Removals | `/routes/manchester-to-oxford/` |
 | 38 | 2026-12-01 | P2 | Manchester to Norwich Removals | `/routes/manchester-to-norwich/` |
+| 39 | 2026-12-02 | P2 | Manchester to Coventry Removals | `/routes/manchester-to-coventry/` |
 
 Day 1 also built the segment itself: `src/lib/studentRemovals.ts`, the
 `/student-removals/` hub, the `[slug]` route, sitemap entries, and header and
@@ -197,6 +198,15 @@ pages (updates of 27 November and 14 October 2026). The A11 overnight closures (
 date the page, so refresh the Thickthorn section after December. Inbound link: the long distance
 service page's route list, after Oxford.
 
+Day 39 (2026-12-02): no earlier page mentioned Coventry. The distance (105 miles, 2 hr 11) is
+Google Maps' usual route on the day (M56, M6, M6 Toll, M42 junction 6, A45). Bus gates, bus lane
+penalties, bay suspension fees and waiver prices come from coventry.gov.uk's print guides; the
+waiver price table is marked valid from 1 April 2019, so the page calls it the published price.
+The council's suspension examples are works, not house moves, so the page tells the customer to
+ask. University of Warwick arrival pages need a login, so the page has no student section. The
+M42 junction 6 line rests on National Highways' 13 April 2026 update. Inbound link: the long
+distance service page's route list, after Birmingham.
+
 Note for the next council page: Bury, Oldham, Rochdale and Wigan all publish no
 dispensation fee, so four pages already make that negative point. Lead any
 further borough page on what the council does publish, not on the absence.
@@ -218,6 +228,8 @@ zones. /locations/hulme/ stays the generic man and van page. End of Term (day
 the university pages and /services/student-storage-manchester/.
 
 ## Indexing
+
+2026-12-02: day 38 page was requested on 2026-12-01 after deploy (accepted). Day 39 page (`/routes/manchester-to-coventry/`) goes in after deploy; if GSC refuses, request it on the next free day.
 
 2026-12-01: day 36 and 37 pages were requested on 2026-11-30 after deploy (accepted). Day 38 page (`/routes/manchester-to-norwich/`) goes in after deploy; if GSC refuses, request it on the next free day.
 
