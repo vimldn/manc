@@ -8,7 +8,7 @@
       "n": 1,
       "title": "Moving Into Deansgate Square? Read This Before Booking a Removal Van",
       "category": "apartments",
-      "status": "committed-awaiting-live-verification",
+      "status": "published",
       "date": "2026-12-03",
       "url": "https://www.vanandmanmanchester.co.uk/moving-guides/moving-into-deansgate-square/",
       "evidence": "Owner-selected pilot, not a verified search-volume claim. Competitor Murad’s names Deansgate Square and discusses advance access; SmartyMoves covers managed flat removals. Differentiation: documented four-tower/lobby layout and explicit unknown management policy, practical lift dimensions, council parking and budget. Sources: https://www.muradsgroup.co.uk/areas/manchester-city-centre/ ; https://smartymoves.co.uk/services/flat-removals/",
@@ -23,7 +23,11 @@
         "source": "https://www.geograph.org.uk/photo/7803711",
         "sha": "295f2460445322f3d399352279b80d5963ee0904",
         "license": "CC BY-SA 2.0"
-      }
+      },
+      "verifiedOn": "2026-12-03",
+      "deployment": "dpl_76hnseybn5B3RDztaSb8jPqmGADM",
+      "commit": "557963312af1cfbfe54d49547c0d787860faa257",
+      "verification": "Production alias matched READY deployment; article HTTP 200, single H1, exact canonical, image HTTP 200 and matching blob SHA, licence credit, sitemap URL and hub/service backlinks. Next.js sitemap output omits image tags despite source including them."
     },
     {
       "n": 2,
@@ -246,7 +250,7 @@
       "n": 36,
       "title": "Bought a Sofa at IKEA Ashton-under-Lyne? Here's How to Get It Home",
       "category": "furniture",
-      "status": "committed-awaiting-live-verification",
+      "status": "published",
       "date": "2026-12-03",
       "url": "https://www.vanandmanmanchester.co.uk/moving-guides/ikea-ashton-under-lyne-sofa-collection/",
       "evidence": "Previously owner-approved first-batch topic; independent competitor https://manchestermanwithvan.com/furniture-collection/ explicitly offers IKEA collection. Specific checkout-versus-independent-van comparison and store-specific collection instructions fill a distinct editorial need. No volume estimate claimed.",
@@ -260,7 +264,11 @@
         "source": "https://www.geograph.org.uk/photo/1279125",
         "sha": "8c23cce73a6e84674d90008dd12ecf53d8cfbda1",
         "license": "CC BY-SA 2.0"
-      }
+      },
+      "verifiedOn": "2026-12-03",
+      "deployment": "dpl_76hnseybn5B3RDztaSb8jPqmGADM",
+      "commit": "557963312af1cfbfe54d49547c0d787860faa257",
+      "verification": "Production alias matched READY deployment; article HTTP 200, single H1, exact canonical, image HTTP 200 and matching blob SHA, licence credit, sitemap URL and hub/service backlinks. Next.js sitemap output omits image tags despite source including them."
     },
     {
       "n": 37,
@@ -482,7 +490,7 @@
       "n": 73,
       "title": "Moving House During a Manchester United Home Game",
       "category": "parking-access",
-      "status": "committed-awaiting-live-verification",
+      "status": "published",
       "date": "2026-12-03",
       "url": "https://www.vanandmanmanchester.co.uk/moving-guides/moving-house-manchester-united-home-game/",
       "evidence": "Existing Old Trafford location page has a brief matchday FAQ, not a standalone planning article. JTK’s local commercial page acknowledges matchday delays (https://jtkremovalsmanchester.co.uk/removals/old-trafford); TfGM provides concrete delay and closure data. Distinct timely practical intent; no search volume claimed.",
@@ -495,7 +503,11 @@
         "source": "https://www.geograph.org.uk/photo/6953832",
         "sha": "81d8bd66a8669d0989fb1e129db33bebabd8b79a",
         "license": "CC BY-SA 2.0"
-      }
+      },
+      "verifiedOn": "2026-12-03",
+      "deployment": "dpl_76hnseybn5B3RDztaSb8jPqmGADM",
+      "commit": "557963312af1cfbfe54d49547c0d787860faa257",
+      "verification": "Production alias matched READY deployment; article HTTP 200, single H1, exact canonical, image HTTP 200 and matching blob SHA, licence credit, sitemap URL and hub/service backlinks. Next.js sitemap output omits image tags despite source including them."
     },
     {
       "n": 74,
@@ -659,5 +671,10 @@
       "category": "original-research",
       "status": "pending"
     }
-  ]
+  ],
+  "remaining": {
+    "pending": 84,
+    "held": 13,
+    "published": 3
+  }
 }
