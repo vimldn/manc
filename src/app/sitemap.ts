@@ -5,6 +5,7 @@ import { site } from "@/lib/config";
 import { services } from "@/lib/services";
 import { locations } from "@/lib/locations";
 import { guides } from "@/lib/guides";
+import { editorialGuides } from "@/lib/editorialGuides";
 import { studentPages } from "@/lib/studentRemovals";
 import { routePages } from "@/lib/routePages";
 import { getPublishedStudentArticles, getStudentPhoto } from "@/lib/studentArticles";
@@ -141,6 +142,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   );
   for (const hub of movingDirectories) { const path = `/${hub.slug}/`; entries.set(path, {path, priority:0.7}); }
   for (const p of directorySpokes) { const path = `/${p.silo}/${p.slug}/`; entries.set(path,{path,priority:0.7,lastModified:new Date(p.publishedAt),images:[site.url+p.image]}); }
+  for (const g of editorialGuides) { const path = `/moving-guides/${g.slug}/`; entries.set(path,{path,priority:0.7,lastModified:new Date(g.updated),images:[site.url+g.image]}); }
   const published = getPublishedStudentArticles();
   for (const article of published) {
     const path = `/moving-guides/${article.slug}/`;

@@ -1,4 +1,6 @@
 import Link from "next/link";
+import Image from "next/image";
+import { editorialGuides, getEditorialGuide } from "@/lib/editorialGuides";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -37,22 +39,24 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
         description: article.description, images: [site.url + photo.src] },
     };
   }
-  const g = getGuide(params.slug);
+  const editorial = getEditorialGuide(params.slug);
+  const g = editorial ?? getGuide(params.slug);
   if (!g) return { robots: { index: false, follow: false } };
   const url = `${site.url}/moving-guides/${g.slug}/`;
   return {
     title: g.title,
     description: g.metaDescription,
     alternates: { canonical: url },
-    openGraph: { title: g.title, description: g.metaDescription, url, type: "article" },
-    twitter: { card: "summary_large_image", title: g.title, description: g.metaDescription },
+    openGraph: { title: g.title, description: g.metaDescription, url, type: "article", ...(editorial ? { images: [{url:site.url+editorial.image,width:editorial.width,height:editorial.height,alt:editorial.alt}] } : {}) },
+    twitter: { card: "summary_large_image", title: g.title, description: g.metaDescription, ...(editorial ? {images:[site.url+editorial.image]} : {}) },
   };
 }
 
 export default function GuidePage({ params }: { params: { slug: string } }) {
   const article = getPublishedStudentArticle(params.slug);
   if (article) return <StudentArticle article={article} />;
-  const g = getGuide(params.slug);
+  const editorial = getEditorialGuide(params.slug);
+  const g = editorial ?? getGuide(params.slug);
   if (!g) notFound();
 
   const url = `${site.url}/moving-guides/${g.slug}/`;
@@ -72,6 +76,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
             url,
             datePublished: g.updated,
             dateModified: g.updated,
+            ...(editorial ? {image:[site.url+editorial.image]} : {}),
           }),
           ...(g.faqs ? [faqSchema(g.faqs)] : []),
           breadcrumbSchema([
@@ -96,7 +101,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
               config. Until then the byline stays with the editorial team
               rather than inventing an author. */}
           <p className="mt-2 text-sm text-gray-500">
-            {isReal(site.operator.name) && isReal(site.operator.role)
+            {editorial ? "From Frank, removals and man-and-van work since 1989" : isReal(site.operator.name) && isReal(site.operator.role)
               ? `Reviewed by ${site.operator.name}, ${site.operator.role} at ${site.name}`
               : `Reviewed by the ${site.name} team`}{" "}
             &bull; Last reviewed {reviewed}
@@ -107,6 +112,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
             <p className="text-gray-800">{g.answer}</p>
           </div>
 
+          {editorial && <><div className="mt-4 flex flex-wrap gap-4 items-center"><Link href="/quote/" className="rounded-md bg-cta px-5 py-3 font-bold text-white">Get a moving quote</Link><CallLink where="editorial_guide_top" className="font-bold text-brand-dark">Call {site.phoneDisplay}</CallLink></div><figure className="mt-6"><Image src={editorial.image} width={editorial.width} height={editorial.height} alt={editorial.alt} className="rounded-lg w-full h-auto" sizes="(max-width: 1023px) 100vw, 66vw" /><figcaption className="mt-2 text-xs text-gray-600">Photo: <a href={editorial.photoSource}>{editorial.credit}</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> · resized and converted to WebP.</figcaption></figure></>}
           {/* Contents */}
           {g.sections.length > 1 && (
             <nav aria-label="On this page" className="mt-6 rounded-lg border border-gray-200 p-4">
@@ -170,7 +176,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
           <section className="mt-10 rounded-lg border border-gray-200 bg-gray-50 p-6">
             <h2 className="text-lg font-bold text-gray-900">Related</h2>
             <ul className="mt-3 space-y-2 text-sm">
-              {g.related.map((r) => (
+              {[...g.related,...editorialGuides.filter(e=>e.older.includes(g.slug)).map(e=>({label:e.h1,href:`/moving-guides/${e.slug}/`}))].map((r) => (
                 <li key={r.href}>
                   <Link href={r.href} className="font-semibold text-brand hover:text-brand-dark">
                     {r.label}

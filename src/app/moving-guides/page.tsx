@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { editorialGuides } from "@/lib/editorialGuides";
 import { movingDirectories } from "@/lib/movingDirectories";
 import Image from "next/image";
 import type { Metadata } from "next";
@@ -49,6 +50,7 @@ export default function MovingGuidesPage() {
           experience of Manchester streets, stairs and loading bays. No filler.
         </p>
 
+        {editorialGuides.length > 0 && <section className="mt-10"><h2>Frank’s latest moving advice</h2><div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{editorialGuides.map(g=><Link key={g.slug} href={`/moving-guides/${g.slug}/`} className="block overflow-hidden rounded-lg border border-gray-200 bg-white hover:border-brand"><Image src={g.image} width={g.width} height={g.height} alt="" sizes="(max-width: 639px) 100vw, 33vw" className="aspect-[3/2] w-full object-cover"/><div className="p-4"><h3>{g.h1}</h3><p className="mt-2 text-sm">{g.metaDescription}</p></div></Link>)}</div></section>}
         {studentArticles.length > 0 && <section className="mt-10" aria-labelledby="student-guides-heading">
           <h2 id="student-guides-heading">Student moves and Manchester halls</h2>
           <p className="mt-3 max-w-3xl">Practical help with moving out of university halls, packing your room and arranging transport between homes or storage.</p>

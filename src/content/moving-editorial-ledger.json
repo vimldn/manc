@@ -1,0 +1,663 @@
+{
+  "version": 1,
+  "approved": "2026-12-02",
+  "supersedes": "moving-directory-ledger.json (historical inventory only; preserve)",
+  "lastRun": "2026-12-03",
+  "records": [
+    {
+      "n": 1,
+      "title": "Moving Into Deansgate Square? Read This Before Booking a Removal Van",
+      "category": "apartments",
+      "status": "committed-awaiting-live-verification",
+      "date": "2026-12-03",
+      "url": "https://www.vanandmanmanchester.co.uk/moving-guides/moving-into-deansgate-square/",
+      "evidence": "Owner-selected pilot, not a verified search-volume claim. Competitor Murad’s names Deansgate Square and discusses advance access; SmartyMoves covers managed flat removals. Differentiation: documented four-tower/lobby layout and explicit unknown management policy, practical lift dimensions, council parking and budget. Sources: https://www.muradsgroup.co.uk/areas/manchester-city-centre/ ; https://smartymoves.co.uk/services/flat-removals/",
+      "sourceUrls": [
+        "https://renaker.com/developments/deansgate-square/",
+        "https://www.simpsonhaugh.com/index.php/projects/deansgate-square",
+        "https://www.listerandlister.com/work/deansgate-square-manchester",
+        "https://www.manchester.gov.uk/parking/tickets-and-fines/parking-restrictions/loading-and-unloading",
+        "https://www.manchester.gov.uk/parking/tickets-and-fines/parking-restrictions/suspending-parking-bays-and-getting-permission-to-park-on-yellow-lines"
+      ],
+      "image": {
+        "source": "https://www.geograph.org.uk/photo/7803711",
+        "sha": "295f2460445322f3d399352279b80d5963ee0904",
+        "license": "CC BY-SA 2.0"
+      }
+    },
+    {
+      "n": 2,
+      "title": "What Nobody Tells You About Moving Into Beetham Tower",
+      "category": "apartments",
+      "status": "held-demand-gate",
+      "evidence": "Owner demand gate: prior GSC screen 24 Aug–21 Nov 2026 showed no matching moving-intent rows across the original named-building/development list; not proof of zero demand. Require corroborated UK moving-intent volume or attributable enquiry before selection."
+    },
+    {
+      "n": 3,
+      "title": "Moving Into Elizabeth Tower: What You Need to Know",
+      "category": "apartments",
+      "status": "held-demand-gate",
+      "evidence": "Owner demand gate: prior GSC screen 24 Aug–21 Nov 2026 showed no matching moving-intent rows across the original named-building/development list; not proof of zero demand. Require corroborated UK moving-intent volume or attributable enquiry before selection."
+    },
+    {
+      "n": 4,
+      "title": "Moving Into Three60: Questions to Ask Before Moving Day",
+      "category": "apartments",
+      "status": "held-demand-gate",
+      "evidence": "Owner demand gate: prior GSC screen 24 Aug–21 Nov 2026 showed no matching moving-intent rows across the original named-building/development list; not proof of zero demand. Require corroborated UK moving-intent volume or attributable enquiry before selection."
+    },
+    {
+      "n": 5,
+      "title": "How to Plan Your Move Into The Blade Manchester",
+      "category": "apartments",
+      "status": "held-demand-gate",
+      "evidence": "Owner demand gate: prior GSC screen 24 Aug–21 Nov 2026 showed no matching moving-intent rows across the original named-building/development list; not proof of zero demand. Require corroborated UK moving-intent volume or attributable enquiry before selection."
+    },
+    {
+      "n": 6,
+      "title": "Moving Into Kampus: What Should You Bring With You?",
+      "category": "apartments",
+      "status": "held-demand-gate",
+      "evidence": "Owner demand gate: prior GSC screen 24 Aug–21 Nov 2026 showed no matching moving-intent rows across the original named-building/development list; not proof of zero demand. Require corroborated UK moving-intent volume or attributable enquiry before selection."
+    },
+    {
+      "n": 7,
+      "title": "What to Know Before Moving Into Manchester's Oxygen Tower",
+      "category": "apartments",
+      "status": "held-demand-gate",
+      "evidence": "Owner demand gate: prior GSC screen 24 Aug–21 Nov 2026 showed no matching moving-intent rows across the original named-building/development list; not proof of zero demand. Require corroborated UK moving-intent volume or attributable enquiry before selection."
+    },
+    {
+      "n": 8,
+      "title": "Moving Into New Victoria: A Practical Guide for Residents",
+      "category": "apartments",
+      "status": "held-demand-gate",
+      "evidence": "Owner demand gate: prior GSC screen 24 Aug–21 Nov 2026 showed no matching moving-intent rows across the original named-building/development list; not proof of zero demand. Require corroborated UK moving-intent volume or attributable enquiry before selection."
+    },
+    {
+      "n": 9,
+      "title": "Moving Into The Filaments in Salford",
+      "category": "apartments",
+      "status": "held-demand-gate",
+      "evidence": "Owner demand gate: prior GSC screen 24 Aug–21 Nov 2026 showed no matching moving-intent rows across the original named-building/development list; not proof of zero demand. Require corroborated UK moving-intent volume or attributable enquiry before selection."
+    },
+    {
+      "n": 10,
+      "title": "What to Check Before Moving Into Affinity Living Riverview",
+      "category": "apartments",
+      "status": "held-demand-gate",
+      "evidence": "Owner demand gate: prior GSC screen 24 Aug–21 Nov 2026 showed no matching moving-intent rows across the original named-building/development list; not proof of zero demand. Require corroborated UK moving-intent volume or attributable enquiry before selection."
+    },
+    {
+      "n": 11,
+      "title": "Moving Into LOCAL Blackfriars: What to Consider",
+      "category": "apartments",
+      "status": "held-demand-gate",
+      "evidence": "Owner demand gate: prior GSC screen 24 Aug–21 Nov 2026 showed no matching moving-intent rows across the original named-building/development list; not proof of zero demand. Require corroborated UK moving-intent volume or attributable enquiry before selection."
+    },
+    {
+      "n": 12,
+      "title": "Moving Into The Residences at Manchester's Circle Square",
+      "category": "apartments",
+      "status": "held-demand-gate",
+      "evidence": "Owner demand gate: prior GSC screen 24 Aug–21 Nov 2026 showed no matching moving-intent rows across the original named-building/development list; not proof of zero demand. Require corroborated UK moving-intent volume or attributable enquiry before selection."
+    },
+    {
+      "n": 13,
+      "title": "How to Move Into a Converted Warehouse in the Northern Quarter",
+      "category": "apartments",
+      "status": "pending"
+    },
+    {
+      "n": 14,
+      "title": "Moving Into a Canal-Side Apartment in Castlefield",
+      "category": "apartments",
+      "status": "pending"
+    },
+    {
+      "n": 15,
+      "title": "What to Ask Your Building Manager Before Moving Into MediaCity",
+      "category": "apartments",
+      "status": "pending"
+    },
+    {
+      "n": 16,
+      "title": "Moving Into One Port Street: How to Prepare",
+      "category": "apartments",
+      "status": "held-demand-gate",
+      "evidence": "Owner demand gate: prior GSC screen 24 Aug–21 Nov 2026 showed no matching moving-intent rows across the original named-building/development list; not proof of zero demand. Require corroborated UK moving-intent volume or attributable enquiry before selection."
+    },
+    {
+      "n": 17,
+      "title": "Moving Into Victoria Riverside: What Residents Should Know",
+      "category": "apartments",
+      "status": "held-demand-gate",
+      "evidence": "Owner demand gate: prior GSC screen 24 Aug–21 Nov 2026 showed no matching moving-intent rows across the original named-building/development list; not proof of zero demand. Require corroborated UK moving-intent volume or attributable enquiry before selection."
+    },
+    {
+      "n": 18,
+      "title": "Moving Into a Furnished Apartment in Salford Quays: What Can You Leave Behind?",
+      "category": "apartments",
+      "status": "pending"
+    },
+    {
+      "n": 19,
+      "title": "What to Know Before Moving Into a Loft Apartment in Ancoats",
+      "category": "apartments",
+      "status": "pending"
+    },
+    {
+      "n": 20,
+      "title": "Moving Into Manchester's Tallest Buildings: Why Preparation Matters",
+      "category": "apartments",
+      "status": "pending"
+    },
+    {
+      "n": 21,
+      "title": "Fallowfield vs Rusholme: Where Should Students Live in Their Second Year?",
+      "category": "students",
+      "status": "pending"
+    },
+    {
+      "n": 22,
+      "title": "Where Manchester Students Can Find Affordable Second-Hand Furniture",
+      "category": "students",
+      "status": "pending"
+    },
+    {
+      "n": 23,
+      "title": "How to Furnish a Fallowfield Student House for £500",
+      "category": "students",
+      "status": "pending"
+    },
+    {
+      "n": 24,
+      "title": "Moving From Manchester Metropolitan University to the University of Salford",
+      "category": "students",
+      "status": "pending"
+    },
+    {
+      "n": 25,
+      "title": "Moving to Manchester for University Without Your Parents' Car",
+      "category": "students",
+      "status": "pending"
+    },
+    {
+      "n": 26,
+      "title": "What Manchester Students Should Buy Locally Rather Than Bring From Home",
+      "category": "students",
+      "status": "pending"
+    },
+    {
+      "n": 27,
+      "title": "What to Know Before Moving Into a Six-Bedroom Student House in Fallowfield",
+      "category": "students",
+      "status": "pending"
+    },
+    {
+      "n": 28,
+      "title": "How to Move a Digital Piano Into Royal Northern College of Music Accommodation",
+      "category": "students",
+      "status": "pending"
+    },
+    {
+      "n": 29,
+      "title": "Moving From Fallowfield to Ancoats After Graduation",
+      "category": "students",
+      "status": "pending"
+    },
+    {
+      "n": 30,
+      "title": "Moving From Hulme to Manchester City Centre After University",
+      "category": "students",
+      "status": "pending"
+    },
+    {
+      "n": 31,
+      "title": "Where to Find Free Moving Boxes Near Manchester's Universities",
+      "category": "students",
+      "status": "pending"
+    },
+    {
+      "n": 32,
+      "title": "What to Know About Moving Into a Student House on Wilmslow Road",
+      "category": "students",
+      "status": "pending"
+    },
+    {
+      "n": 33,
+      "title": "How to Get Your Belongings From Manchester Airport to Your Student Accommodation",
+      "category": "students",
+      "status": "pending"
+    },
+    {
+      "n": 34,
+      "title": "Furnished vs Unfurnished Student Houses in Manchester: Which Costs Less Overall?",
+      "category": "students",
+      "status": "pending"
+    },
+    {
+      "n": 35,
+      "title": "What Parents Should Know About Manchester's September University Move-In Weekend",
+      "category": "students",
+      "status": "pending"
+    },
+    {
+      "n": 36,
+      "title": "Bought a Sofa at IKEA Ashton-under-Lyne? Here's How to Get It Home",
+      "category": "furniture",
+      "status": "committed-awaiting-live-verification",
+      "date": "2026-12-03",
+      "url": "https://www.vanandmanmanchester.co.uk/moving-guides/ikea-ashton-under-lyne-sofa-collection/",
+      "evidence": "Previously owner-approved first-batch topic; independent competitor https://manchestermanwithvan.com/furniture-collection/ explicitly offers IKEA collection. Specific checkout-versus-independent-van comparison and store-specific collection instructions fill a distinct editorial need. No volume estimate claimed.",
+      "sourceUrls": [
+        "https://www.ikea.com/gb/en/stores/manchester/",
+        "https://www.ikea.com/gb/en/customer-service/knowledge/articles/e5eeg8fe-8804-46fc-gf83-7f20g591e899.html",
+        "https://www.ikea.com/gb/en/customer-service/knowledge/articles/84667ffe-1557-4108-b40d-71bf0b8cce47.html",
+        "https://www.ikea.com/gb/en/customer-service/services/delivery/"
+      ],
+      "image": {
+        "source": "https://www.geograph.org.uk/photo/1279125",
+        "sha": "8c23cce73a6e84674d90008dd12ecf53d8cfbda1",
+        "license": "CC BY-SA 2.0"
+      }
+    },
+    {
+      "n": 37,
+      "title": "IKEA Warrington vs Ashton-under-Lyne: Which Is Better for Manchester Shoppers?",
+      "category": "furniture",
+      "status": "pending"
+    },
+    {
+      "n": 38,
+      "title": "How to Get Furniture From IKEA to a Manchester City Centre Apartment",
+      "category": "furniture",
+      "status": "pending"
+    },
+    {
+      "n": 39,
+      "title": "How to Furnish a Manchester Flat Using Facebook Marketplace",
+      "category": "furniture",
+      "status": "pending"
+    },
+    {
+      "n": 40,
+      "title": "Where to Buy Second-Hand Office Furniture in Greater Manchester",
+      "category": "furniture",
+      "status": "pending"
+    },
+    {
+      "n": 41,
+      "title": "Buying Furniture From an Altrincham Auction? Here's What Happens Next",
+      "category": "furniture",
+      "status": "pending"
+    },
+    {
+      "n": 42,
+      "title": "How to Collect Furniture From Manchester's Trafford Retail Park",
+      "category": "furniture",
+      "status": "pending"
+    },
+    {
+      "n": 43,
+      "title": "Buying a Sofa From Someone in Didsbury Without Owning a Van",
+      "category": "furniture",
+      "status": "pending"
+    },
+    {
+      "n": 44,
+      "title": "Where to Find Affordable Second-Hand Furniture in Stockport",
+      "category": "furniture",
+      "status": "pending"
+    },
+    {
+      "n": 45,
+      "title": "How to Collect Furniture From Multiple Greater Manchester Sellers in One Trip",
+      "category": "furniture",
+      "status": "pending"
+    },
+    {
+      "n": 46,
+      "title": "What to Check Before Buying a Second-Hand Piano in Manchester",
+      "category": "furniture",
+      "status": "pending"
+    },
+    {
+      "n": 47,
+      "title": "Buying Furniture From an Apartment in Deansgate: Questions to Ask the Seller",
+      "category": "furniture",
+      "status": "pending"
+    },
+    {
+      "n": 48,
+      "title": "How to Get a Large Fridge Freezer From Costco Trafford Park to Your Home",
+      "category": "furniture",
+      "status": "pending"
+    },
+    {
+      "n": 49,
+      "title": "Collecting Furniture From Manchester's Vintage Shops Without a Car",
+      "category": "furniture",
+      "status": "pending"
+    },
+    {
+      "n": 50,
+      "title": "What Does It Cost to Collect a Single Piece of Furniture Across Greater Manchester?",
+      "category": "furniture",
+      "status": "pending"
+    },
+    {
+      "n": 51,
+      "title": "What You Gain and Lose When Moving From Ancoats to Didsbury",
+      "category": "neighbourhoods",
+      "status": "pending"
+    },
+    {
+      "n": 52,
+      "title": "Moving From Manchester City Centre to Altrincham: What Changes?",
+      "category": "neighbourhoods",
+      "status": "pending"
+    },
+    {
+      "n": 53,
+      "title": "Moving From a Northern Quarter Apartment to a Chorlton Family Home",
+      "category": "neighbourhoods",
+      "status": "pending"
+    },
+    {
+      "n": 54,
+      "title": "Moving From Salford Quays to Sale: What Should You Budget?",
+      "category": "neighbourhoods",
+      "status": "pending"
+    },
+    {
+      "n": 55,
+      "title": "Didsbury vs Chorlton: Where Would Your Family Be Better Off?",
+      "category": "neighbourhoods",
+      "status": "pending"
+    },
+    {
+      "n": 56,
+      "title": "Moving From Fallowfield to West Didsbury After Graduation",
+      "category": "neighbourhoods",
+      "status": "pending"
+    },
+    {
+      "n": 57,
+      "title": "Moving From Manchester City Centre to Stockport: How Much Space Could You Gain?",
+      "category": "neighbourhoods",
+      "status": "pending"
+    },
+    {
+      "n": 58,
+      "title": "What to Know Before Moving Into a Victorian Terrace in Levenshulme",
+      "category": "neighbourhoods",
+      "status": "pending"
+    },
+    {
+      "n": 59,
+      "title": "Moving From Prestwich Into Manchester City Centre",
+      "category": "neighbourhoods",
+      "status": "pending"
+    },
+    {
+      "n": 60,
+      "title": "Moving From Manchester to Wilmslow: What to Consider",
+      "category": "neighbourhoods",
+      "status": "pending"
+    },
+    {
+      "n": 61,
+      "title": "Moving From Ancoats to New Islington: Is It Worth the Effort?",
+      "category": "neighbourhoods",
+      "status": "pending"
+    },
+    {
+      "n": 62,
+      "title": "Moving From Rusholme to Withington: What to Expect",
+      "category": "neighbourhoods",
+      "status": "pending"
+    },
+    {
+      "n": 63,
+      "title": "Downsizing From a Hale Family Home to a Manchester Apartment",
+      "category": "neighbourhoods",
+      "status": "pending"
+    },
+    {
+      "n": 64,
+      "title": "Moving From Manchester City Centre to Bury",
+      "category": "neighbourhoods",
+      "status": "pending"
+    },
+    {
+      "n": 65,
+      "title": "Moving From Eccles to Salford Quays",
+      "category": "neighbourhoods",
+      "status": "pending"
+    },
+    {
+      "n": 66,
+      "title": "Moving From Worsley to Manchester City Centre",
+      "category": "neighbourhoods",
+      "status": "pending"
+    },
+    {
+      "n": 67,
+      "title": "What to Know Before Moving Into a Terraced House in Stretford",
+      "category": "neighbourhoods",
+      "status": "pending"
+    },
+    {
+      "n": 68,
+      "title": "Moving From Oldham to Manchester for Work",
+      "category": "neighbourhoods",
+      "status": "pending"
+    },
+    {
+      "n": 69,
+      "title": "Moving From Manchester to Knutsford: What Changes?",
+      "category": "neighbourhoods",
+      "status": "pending"
+    },
+    {
+      "n": 70,
+      "title": "Moving From a Didsbury Family Home to a City Centre Apartment",
+      "category": "neighbourhoods",
+      "status": "pending"
+    },
+    {
+      "n": 71,
+      "title": "Can a Removal Van Park on Double Yellow Lines in Manchester?",
+      "category": "parking-access",
+      "status": "pending"
+    },
+    {
+      "n": 72,
+      "title": "Where Can Removal Vans Load and Unload in the Northern Quarter?",
+      "category": "parking-access",
+      "status": "pending"
+    },
+    {
+      "n": 73,
+      "title": "Moving House During a Manchester United Home Game",
+      "category": "parking-access",
+      "status": "committed-awaiting-live-verification",
+      "date": "2026-12-03",
+      "url": "https://www.vanandmanmanchester.co.uk/moving-guides/moving-house-manchester-united-home-game/",
+      "evidence": "Existing Old Trafford location page has a brief matchday FAQ, not a standalone planning article. JTK’s local commercial page acknowledges matchday delays (https://jtkremovalsmanchester.co.uk/removals/old-trafford); TfGM provides concrete delay and closure data. Distinct timely practical intent; no search volume claimed.",
+      "sourceUrls": [
+        "https://tfgm.com/getting-to-old-trafford",
+        "https://tfgm.com/getting-to-old-trafford/matchday-bus-diversions",
+        "https://www.manutd.com/en/club/visit-old-trafford/getting-here"
+      ],
+      "image": {
+        "source": "https://www.geograph.org.uk/photo/6953832",
+        "sha": "81d8bd66a8669d0989fb1e129db33bebabd8b79a",
+        "license": "CC BY-SA 2.0"
+      }
+    },
+    {
+      "n": 74,
+      "title": "Moving House Near the Etihad Stadium on Match Day",
+      "category": "parking-access",
+      "status": "pending"
+    },
+    {
+      "n": 75,
+      "title": "What to Know Before Moving Into a Property on Deansgate",
+      "category": "parking-access",
+      "status": "pending"
+    },
+    {
+      "n": 76,
+      "title": "How Manchester Marathon Road Closures Can Affect Your Moving Day",
+      "category": "parking-access",
+      "status": "pending"
+    },
+    {
+      "n": 77,
+      "title": "Can a Removal Van Access Manchester's Pedestrianised Streets?",
+      "category": "parking-access",
+      "status": "pending"
+    },
+    {
+      "n": 78,
+      "title": "Moving Into a Terraced House With Permit Parking in Chorlton",
+      "category": "parking-access",
+      "status": "pending"
+    },
+    {
+      "n": 79,
+      "title": "How the Manchester Christmas Markets Can Affect City Centre Removals",
+      "category": "parking-access",
+      "status": "pending"
+    },
+    {
+      "n": 80,
+      "title": "Moving House During Parklife Weekend: What Prestwich Residents Should Know",
+      "category": "parking-access",
+      "status": "pending"
+    },
+    {
+      "n": 81,
+      "title": "Why Moving Out of a Manchester Mill Conversion Can Be Complicated",
+      "category": "local-problems",
+      "status": "pending"
+    },
+    {
+      "n": 82,
+      "title": "Moving Furniture Into a Narrow Victorian Terrace in Longsight",
+      "category": "local-problems",
+      "status": "pending"
+    },
+    {
+      "n": 83,
+      "title": "How to Move a Piano Out of a Didsbury Victorian House",
+      "category": "local-problems",
+      "status": "pending"
+    },
+    {
+      "n": 84,
+      "title": "Moving Into a Manchester Apartment With a Spiral Staircase",
+      "category": "local-problems",
+      "status": "pending"
+    },
+    {
+      "n": 85,
+      "title": "Moving Into a House Near Manchester Airport: What to Consider",
+      "category": "local-problems",
+      "status": "pending"
+    },
+    {
+      "n": 86,
+      "title": "How to Move Your Belongings Across Manchester Without a Car",
+      "category": "local-problems",
+      "status": "pending"
+    },
+    {
+      "n": 87,
+      "title": "Moving From a Manchester House Into a Retirement Apartment",
+      "category": "local-problems",
+      "status": "pending"
+    },
+    {
+      "n": 88,
+      "title": "Moving Your Business From Manchester City Centre to Trafford Park",
+      "category": "local-problems",
+      "status": "pending"
+    },
+    {
+      "n": 89,
+      "title": "Moving Into a House on One of Manchester's Busy Tram Routes",
+      "category": "local-problems",
+      "status": "pending"
+    },
+    {
+      "n": 90,
+      "title": "Moving From a House With a Driveway to a Manchester Apartment Without One",
+      "category": "local-problems",
+      "status": "pending"
+    },
+    {
+      "n": 91,
+      "title": "The 2027 Manchester Moving Cost Index",
+      "category": "original-research",
+      "status": "pending"
+    },
+    {
+      "n": 92,
+      "title": "Manchester's Most Expensive Neighbourhoods to Move Into",
+      "category": "original-research",
+      "status": "pending"
+    },
+    {
+      "n": 93,
+      "title": "What Manchester Students Actually Spend on Moving House",
+      "category": "original-research",
+      "status": "pending"
+    },
+    {
+      "n": 94,
+      "title": "Manchester's Moving Map: Where People Are Relocating to and From",
+      "category": "original-research",
+      "status": "pending"
+    },
+    {
+      "n": 95,
+      "title": "Manchester's Most Challenging Neighbourhoods for Moving Day",
+      "category": "original-research",
+      "status": "pending"
+    },
+    {
+      "n": 96,
+      "title": "What £250,000 Buys You Across Greater Manchester",
+      "category": "original-research",
+      "status": "pending"
+    },
+    {
+      "n": 97,
+      "title": "How Much Does It Cost to Furnish a Manchester Apartment From Scratch?",
+      "category": "original-research",
+      "status": "pending"
+    },
+    {
+      "n": 98,
+      "title": "The True Cost of Moving From Manchester City Centre to the Suburbs",
+      "category": "original-research",
+      "status": "pending"
+    },
+    {
+      "n": 99,
+      "title": "Manchester's Apartment Boom: How High-Rise Living Is Changing the Removals Industry",
+      "category": "original-research",
+      "status": "pending"
+    },
+    {
+      "n": 100,
+      "title": "The Manchester Second-Hand Furniture Price Index 2027",
+      "category": "original-research",
+      "status": "pending"
+    }
+  ]
+}
